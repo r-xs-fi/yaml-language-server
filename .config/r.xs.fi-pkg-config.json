@@ -1,0 +1,14 @@
+{
+	"usage_examples": [
+		{
+			"title": "Launch",
+			"cmd": "",
+			"docker_opts": ["--volume=$(pwd):$(pwd)", "--workdir=$(pwd)"]
+		}
+	],
+	"not_building_for_platforms_because": {
+		"linux/arm/v7": "no node base image for this platform",
+		"linux/riscv64": "no node base image for this platform"
+	},
+	"supply_chain_descriptor": "npm-package:yaml-language-server"
+}

@@ -1,0 +1,12 @@
+{
+	"for_description_of_this_file_see": "https://github.com/function61/turbobob",
+	"version_major": 1,
+	"project_name": "YAML Language Server",
+	"meta": {
+		"description": "Container image for YAML Language Server - Language Server for YAML Files.",
+		"website": "https://github.com/redhat-developer/yaml-language-server"
+	},
+	"docker_images": [
+		{ "image": "ghcr.io/r-xs-fi/yaml-language-server", "platforms": ["linux/amd64", "linux/arm64"], "tag_latest": true }
+	]
+}
